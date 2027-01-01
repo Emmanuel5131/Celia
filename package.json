@@ -23,12 +23,12 @@
     "commit": "commit"
   },
   "devDependencies": {
-    "@commitlint/cli": "21.2.2",
-    "@commitlint/config-conventional": "21.2.2",
-    "@commitlint/prompt-cli": "21.2.2",
-    "@commitlint/types": "21.2.0",
-    "@neon/config": "^1.10.0",
-    "lefthook": "2.1.10",
+    "@commitlint/cli": "21.3.0",
+    "@commitlint/config-conventional": "21.3.0",
+    "@commitlint/prompt-cli": "21.3.0",
+    "@commitlint/types": "21.3.0",
+    "@neon/config": "^1.20.1",
+    "lefthook": "2.3.3",
     "semantic-release": "25.0.9"
   },
   "pnpm": {
